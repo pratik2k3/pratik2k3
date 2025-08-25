@@ -1,14 +1,83 @@
-<h1 align="center">Hi 👋, I'm Pratik Karode</h1>
-<h3 align="center">A passionate Java Full Stack Developer from Pune</h3>
+# Hi 👋, I'm Pratik Karode   
+🚀 **Java Full Stack Developer | Spring Boot | React | SQL | IoT & ML Enthusiast**  
 
-- 🔭 I’m currently working on [Student Management System](https://github.com/pratik2k3/Student-Management-System)
+🔹 Experienced in building scalable **backend systems** and integrating **frontend with IoT platforms**.  
+🔹 Skilled in Java, Spring Boot, React, PostgreSQL, and backend design patterns.  
+🔹 Passionate about creating impactful applications combining **software development, IoT, and AI/ML**.  
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pratik karode" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pratik karode" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## 🛠️ Tech Stack  
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratik2k3&show_icons=true&locale=en&layout=compact" alt="pratik2k3" /></p>
+**Programming Languages**  
+`Java` | `C/C++` | `Python` | `SQL`  
+
+**Frameworks & Libraries**  
+`Spring Boot` | `Hibernate` | `Spring Data JPA` | `React.js` | `Collections Framework` | `OOP`  
+
+**Databases**  
+`PostgreSQL` | `MySQL`  
+
+**Developer Tools**  
+`Git` | `GitHub` | `Postman` | `Jira` | `VS Code`  
+
+**Concepts & Patterns**  
+`Multithreading` | `Exception Handling` | `Factory Pattern` | `Singleton Pattern` | `Template Pattern`  
+
+---
+
+## 💼 Experience  
+
+**Software Developer Intern – Celoxis Technologies** *(Jan 2024 – May 2024, Pune)*  
+- Developed and maintained **RESTful APIs** using Spring Boot.  
+- Implemented **CRUD operations** and optimized **PostgreSQL queries**.  
+- Utilized **Java Collections and multithreading** for efficient backend modules.  
+- Applied **OOP principles** for reusable, clean code.  
+- Worked in **Agile environment** with sprint planning and code reviews.  
+
+---
+
+## 📌 Featured Projects  
+
+🔹 **Quiz Application**  
+*Java, OOP, Method Overloading & Overriding, Abstract Class*  
+- Developed an interactive quiz app that provides immediate feedback.  
+- Showcases flexibility of **Java OOP concepts** in application design.  
+
+🔹 **IoT Connectivity Platform – IoT Connect Hub**  
+*React, JavaScript, Embedded C/C++, ATmega328P, ESP8266, HTTP Protocol*  
+- Built a **web-based IoT platform** enabling **real-time data visualization & device control**.  
+- Achieved seamless **frontend-backend integration** for IoT devices.  
+
+🔹 **Skin Disease Detection using Machine Learning**  
+*Python, VGG16, Scikit-Learn, Pandas, NumPy, Jupyter Notebook*  
+- Developed a CNN-based model to classify **skin diseases from image data**.  
+- Applied **data preprocessing, feature extraction, and classification techniques**.  
+
+---
+
+## 🎓 Education  
+
+- **B.Tech in Electronics & Telecommunication** – Vishwakarma Institute of Information Technology, Pune (2022 – 2025) | *CGPA: 8.33*  
+- **Diploma in Electronics & Telecommunication** – Government Polytechnic, Amravati (2019 – 2022) | *Percentage: 87%*  
+
+---
+
+## 🌱 Currently Exploring  
+- **DevOps Tools:** Docker, Kubernetes, Ansible, Kafka  
+- **CI/CD & Automation** – Jenkins, GitHub Actions  
+- **Linux System Programming & Administration**  
+- **Cloud Technologies:** AWS, Azure  
+- **MLOps** – Deploying & monitoring ML models  
+
+---
+
+## 🌐 Connect with me  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-karode-1a42ba233/)  
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pratik2k3)  
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karodepratik2003@gmail.com)  
+
+---
+
+⚡ *"Code, Build, Automate – turning ideas into impactful solutions."*  
