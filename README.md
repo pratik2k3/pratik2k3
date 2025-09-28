@@ -1,7 +1,7 @@
 # Hi 👋, I'm Pratik Karode   
 🚀 **Java Full Stack Developer | Spring Boot | React | SQL | IoT & ML Enthusiast**  
 
-🔹 Experienced in building scalable **backend systems** and integrating **frontend with IoT platforms**.  
+🔹 Experienced in building scalable **FrontEnd & backend systems** and integrating **frontend with IoT platforms**.  
 🔹 Skilled in Java, Spring Boot, React, PostgreSQL, and backend design patterns.  
 🔹 Passionate about creating impactful applications combining **software development, IoT, and AI/ML**.  
 
@@ -10,10 +10,10 @@
 ## 🛠️ Tech Stack  
 
 **Programming Languages**  
-`Java` | `C/C++` | `Python` | `SQL`  
+`Java` |  'JavaScript' | `Python` | `SQL`  
 
 **Frameworks & Libraries**  
-`Spring Boot` | `Hibernate` | `Spring Data JPA` | `React.js` | `Collections Framework` | `OOP`  
+`Spring Boot` | 'React' | `Hibernate` | `Spring Data JPA` | `React.js` | `Collections Framework` | `OOP`  
 
 **Databases**  
 `PostgreSQL` | `MySQL`  
@@ -68,7 +68,8 @@
 - **CI/CD & Automation** – Jenkins, GitHub Actions  
 - **Linux System Programming & Administration**  
 - **Cloud Technologies:** AWS, Azure  
-- **MLOps** – Deploying & monitoring ML models  
+- **MLOps** – Deploying & monitoring ML models 
+-**Language** - 
 
 ---
 
